@@ -1,0 +1,153 @@
+!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>Cyber Security Portfolio</title>
+
+  <style>
+
+    :root {
+
+      --bg: #0b0f17;
+
+      --panel: #111827;
+
+      --text: #e5e7eb;
+
+      --muted: #9ca3af;
+
+      --brand: #60a5fa;
+
+      --accent: #34d399;
+
+      --danger: #ef4444;
+
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+
+      margin: 0; font-family: Arial, sans-serif;
+
+      background: var(--bg); color: var(--text);
+
+      line-height: 1.6;
+
+    }
+
+    header {
+
+      padding: 20px; text-align: center;
+
+      background: var(--panel); border-bottom: 2px solid #1f2937;
+
+    }
+
+    header h1 { margin: 0; font-size: 32px; }
+
+    header p { margin: 5px 0; color: var(--muted); }
+
+    nav a {
+
+      margin: 0 10px; color: var(--brand); text-decoration: none; font-weight: bold;
+
+    }
+
+    section { padding: 50px 20px; max-width: 1000px; margin: auto; }
+
+    h2 { color: var(--brand); margin-bottom: 10px; }
+
+    .skills, .projects { display: grid; gap: 20px; }
+
+    .skills { grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); }
+
+    .skill, .project {
+
+      background: var(--panel); padding: 20px; border-radius: 10px;
+
+      border: 1px solid #1f2937; transition: transform 0.2s;
+
+    }
+
+    .skill:hover, .project:hover { transform: translateY(-5px); }
+
+    .project a { color: var(--accent); text-decoration: none; }
+
+    form input, form textarea {
+
+      width: 100%; padding: 10px; margin: 8px 0;
+
+      border-radius: 6px; border: 1px solid #374151;
+
+      background: #0f172a; color: var(--text);
+
+    }
+
+    form button {
+
+      background: var(--brand); color: white; font-weight: bold;
+
+      padding: 10px 20px; border: none; border-radius: 8px;
+
+      cursor: pointer; transition: background 0.2s;
+
+    }
+
+    form button:hover { background: #3b82f6; }
+
+    footer {
+
+      text-align: center; padding: 20px;
+
+      background: var(--panel); color: var(--muted);
+
+    }
+
+  </style>
+
+</head>
+
+<body>
+
+  <header>
+
+    <h1>Your Name</h1>
+
+    <p>Cyber Security Specialist | Ethical Hacker</p>
+
+    <nav>
+
+      <a href="#about">About</a>
+
+      <a href="#skills">Skills</a>
+
+      <a href="#projects">Projects</a>
+
+      <a href="#contact">Contact</a>
+
+    </nav>
+
+  </header>
+
+ <section id="about">
+
+    <h2>About Me</h2>
+
+    <p>
+
+      I am a passionate cyber security professional with experience in ethical hacking,
+
+      penetration testing, and security analysis. I focus on building secure applications
+
+      and defending systems from modern threats.
+
+    </p>
+
+  </section>
